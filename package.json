@@ -1,0 +1,12 @@
+{
+  "name": "pdf-reflow-reader",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "selftest": "node test/selftest.mjs",
+    "test": "node test/selftest.mjs && node test/run.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
